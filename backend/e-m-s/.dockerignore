@@ -1,0 +1,8 @@
+
+.git
+.mvn
+src
+target/*
+!target/e-m-s-0.0.1-SNAPSHOT.jar
+Dockerfile
+.dockerignore
