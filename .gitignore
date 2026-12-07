@@ -1,0 +1,29 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Environment config. Copy the *.example files and fill them in.
+backend/e-m-s/src/main/resources/application-local.properties
+backend/e-m-s/src/main/resources/application-prod.properties
+frontend/ems/src/environments/environment.ts
+frontend/ems/src/environments/environment.development.ts
+
+# Logs
+*.log
+
+# Local database dumps
+dump-*.sql
+
+# Java / Maven
+backend/e-m-s/target/
+
+# Node / Angular
+frontend/ems/node_modules/
+frontend/ems/dist/
+frontend/ems/.angular/
+frontend/ems/coverage/

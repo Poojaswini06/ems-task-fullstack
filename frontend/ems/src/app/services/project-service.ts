@@ -3,10 +3,11 @@ import { HttpClient, HttpParams } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { AssignEmployeeRequest } from '../model/AssignEmployeeRequest';
 import { Project } from '../model/project';
+import { environment } from '../../environments/environment';
 
 @Injectable({ providedIn: 'root' })
 export class ProjectService {
-  private apiUrl = 'http://localhost:8080/api/projects';
+  private apiUrl = `${environment.apiUrl}/projects`;
 
 
 
